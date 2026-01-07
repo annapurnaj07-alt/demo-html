@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Settings - Reminder App (Mobile)</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="phone">
+    <div class="header">
+      <i class="fa-solid fa-arrow-left back"></i>
+      <div class="title">Settings</div>
+    </div>
+
+    <div class="search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input id="searchInput" placeholder="Search for a setting...">
+    </div>
+
+    <div class="list" id="list">
+      <!-- items rendered statically here -->
+      <div class="item" data-section="profile">
+        <div class="left"><i class="fa-solid fa-user"></i><span>Profile Settings</span></div>
+        <i class="fa-solid fa-chevron-right"></i>
+      </div>
+
+      <div class="item" data-section="whatsapp">
+        <div class="left"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp Integration</span></div>
+        <i class="fa-solid fa-chevron-right"></i>
+      </div>
+
+      <div class="item" data-section="notifications">
+        <div class="left"><i class="fa-solid fa-bell"></i><span>Notification Preferences</span></div>
+        <i class="fa-solid fa-chevron-right"></i>
+      </div>
+
+      <div class="item" data-section="security">
+        <div class="left"><i class="fa-solid fa-shield-halved"></i><span>Security Settings</span></div>
+        <i class="fa-solid fa-chevron-right"></i>
+      </div>
+
+      <div class="item" data-section="app">
+        <div class="left"><i class="fa-solid fa-sliders"></i><span>App Settings</span></div>
+        <i class="fa-solid fa-chevron-right"></i>
+      </div>
+
+      <div class="item" data-section="support">
+        <div class="left"><i class="fa-solid fa-headset"></i><span>Support & Feedback</span></div>
+        <i class="fa-solid fa-chevron-right"></i>
+      </div>
+    </div>
+
+    <!-- drawer / details area (hidden by default) -->
+    <div class="panel" id="panel" aria-hidden="true">
+      <div id="panelContent"></div>
+      <div class="panel-actions">
+        <button id="panelClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
